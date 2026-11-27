@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "name": "Ember",
-  "author": "Your Name",
+  "name": "EmberTest2",
+  "author": "wioh",
   "version": "1.0",
-  "description": "Warm orange on dark brown.",
+  "description": "Skin for testing 2",
   "cover_shape": "rounded",
   "palette": {
     "bg": "#1B1410",
