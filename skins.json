@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ember",
+    "name": "Ember",
+    "author": "Reborn examples",
+    "description": "Warm colours on Reborn's own layout.",
+    "palette": { "bg": "#1B1410", "text": "#FFF4E6", "muted": "#C9B8A6", "dim": "#8F7F70", "accent": "#FF9F43" }
+  }
+]

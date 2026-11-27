@@ -1,0 +1,52 @@
+name: Submit a skin
+description: Share a skin for Reborn on the Innioasis Y2
+title: "Skin: "
+labels: ["skin submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your skin! Every submission is looked at by hand before it is added to the gallery.
+        New to skins? Read the [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md).
+  - type: input
+    id: name
+    attributes:
+      label: Skin name
+      placeholder: Ember
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Your name (as it should appear on the site)
+      placeholder: Your name or username
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: One or two sentences about the look.
+    validations:
+      required: true
+  - type: textarea
+    id: skin
+    attributes:
+      label: Skin files
+      description: Drag and drop a .zip of your skin folder here (it must contain skin.json).
+    validations:
+      required: true
+  - type: textarea
+    id: previews
+    attributes:
+      label: Preview images
+      description: Drag and drop screenshots from the player, for example Now Playing, Home and Albums. Skins with only colours can skip this.
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before you send
+      options:
+        - label: I made this skin, or I have permission to share everything in it, including fonts and pictures.
+          required: true
+        - label: I tried it on a player and it loads without errors.
+          required: false
