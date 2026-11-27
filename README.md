@@ -10,7 +10,8 @@ skins/
 gallery/
   Ember/            <- only for the website, never downloaded
     1.png 2.png 3.png   screenshots, shown in this order
-    about.json          {"author": "...", "description": "..."}   (optional)
 ```
+
+The name, author and description shown on the site come from each skin's own `skin.json`.
 
 Submit a skin with the issue form. Every skin is reviewed by hand (see `REVIEWING.md`).
